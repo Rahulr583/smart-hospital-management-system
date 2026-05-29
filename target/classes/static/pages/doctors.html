@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Doctors</title>
+
+    <link rel="stylesheet" href="/css/doctor.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <a href="/index.html">Home</a>
+    <a href="/pages/appointments.html">Appointments</a>
+    <a href="/pages/login.html">Logout</a>
+</nav>
+
+<div class="container">
+
+    <div class="topbar">
+        <h1>Doctors</h1>
+
+        <button id="addDoctorBtn">
+            <i class="fa-solid fa-plus"></i> Add Doctor
+        </button>
+    </div>
+
+    <!-- DOCTOR GRID -->
+    <div class="doctor-grid">
+
+        <div class="doctor-card">
+            <img src="https://i.pravatar.cc/150?img=12">
+            <h2>Dr. Raj Mehta</h2>
+            <p>Cardiologist</p>
+
+            <div class="doctor-info">
+                <span><i class="fa-solid fa-phone"></i> +91 9876543210</span>
+            </div>
+
+            <button class="view-btn" onclick="viewProfile('Dr. Raj Mehta')">
+                View Profile
+            </button>
+        </div>
+
+        <div class="doctor-card">
+            <img src="https://i.pravatar.cc/150?img=32">
+            <h2>Dr. Priya Sharma</h2>
+            <p>Neurologist</p>
+
+            <div class="doctor-info">
+                <span><i class="fa-solid fa-phone"></i> +91 9876543211</span>
+            </div>
+
+            <button class="view-btn" onclick="viewProfile('Dr. Priya Sharma')">
+                View Profile
+            </button>
+        </div>
+
+        <div class="doctor-card">
+            <img src="https://i.pravatar.cc/150?img=45">
+            <h2>Dr. Aman Verma</h2>
+            <p>Orthopedic</p>
+
+            <div class="doctor-info">
+                <span><i class="fa-solid fa-phone"></i> +91 9876543212</span>
+            </div>
+
+            <button class="view-btn" onclick="viewProfile('Dr. Aman Verma')">
+                View Profile
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/js/doctor.js"></script>
+
+</body>
+</html>

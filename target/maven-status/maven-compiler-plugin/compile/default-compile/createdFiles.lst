@@ -1,0 +1,10 @@
+com\hospital\controller\AuthController.class
+com\hospital\entity\User.class
+com\hospital\repository\AppointmentRepository.class
+com\hospital\entity\Appointment.class
+com\hospital\HospitalManagementApplication.class
+com\hospital\controller\DoctorController.class
+com\hospital\controller\PatientController.class
+com\hospital\controller\AppointmentController.class
+com\hospital\repository\UserRepository.class
+com\hospital\controller\HomeController.class

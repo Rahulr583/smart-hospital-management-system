@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment</title>
+
+    <link rel="stylesheet" href="/css/appointment.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="form-box">
+
+            <h2>Book Appointment</h2>
+            <p class="subtitle">Smart Hospital Management System</p>
+
+            <form id="appointmentForm">
+
+                <div class="input-box">
+                    <input type="text" id="patientName" name="patientName" required>
+                    <label for="patientName">Patient Name</label>
+                </div>
+
+                <div class="input-box">
+                    <input type="text" id="doctorName" name="doctorName" required>
+                    <label for="doctorName">Doctor Name</label>
+                </div>
+
+                <div class="input-box">
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="input-box">
+                    <input type="time" id="time" name="time" required>
+                </div>
+
+                <div class="input-box">
+                    <textarea id="problem" name="problem" required></textarea>
+                    <label for="problem">Describe Problem</label>
+                </div>
+
+                <button type="submit">Book Appointment</button>
+
+            </form>
+
+        </div>
+    </div>
+
+    <script src="/js/appointment.js"></script>
+
+</body>
+</html>
